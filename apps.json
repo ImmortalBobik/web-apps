@@ -22,5 +22,11 @@
     "title": "Carter Run",
     "description": "Run, jump and slide through Carter's PC — how far can you get?",
     "created": "2026-11-27"
+  },
+  {
+    "slug": "carter-fling",
+    "title": "Carter Fling",
+    "description": "Sling Carter into towers of PC parts and take out every bug",
+    "created": "2026-11-30"
   }
 ]
