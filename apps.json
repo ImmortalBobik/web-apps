@@ -28,5 +28,11 @@
     "title": "Carter Fling",
     "description": "Sling Carter into towers of PC parts and take out every bug",
     "created": "2026-11-30"
+  },
+  {
+    "slug": "carter-drift",
+    "title": "Carter Drift",
+    "description": "Drift Carter around the track, beat your best lap and race your own ghost",
+    "created": "2026-12-01"
   }
 ]
