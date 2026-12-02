@@ -34,5 +34,11 @@
     "title": "Carter Drift",
     "description": "Drift Carter around the track, beat your best lap and race your own ghost",
     "created": "2026-12-01"
+  },
+  {
+    "slug": "carter-jump",
+    "title": "Carter Jump",
+    "description": "Run, jump and wall-jump Carter through five short platformer levels",
+    "created": "2026-12-02"
   }
 ]
