@@ -40,5 +40,11 @@
     "title": "Carter Jump",
     "description": "Run, jump and wall-jump Carter through five short platformer levels",
     "created": "2026-12-02"
+  },
+  {
+    "slug": "carter-climb",
+    "title": "Carter Climb",
+    "description": "Bounce Carter up an endless tower of RAM sticks — how high can you go?",
+    "created": "2026-12-03"
   }
 ]
