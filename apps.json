@@ -46,5 +46,11 @@
     "title": "Carter Climb",
     "description": "Bounce Carter up an endless tower of RAM sticks — how high can you go?",
     "created": "2026-12-03"
+  },
+  {
+    "slug": "carter-golf",
+    "title": "Carter Golf",
+    "description": "Nine holes of minimalist mini golf — Carter is the ball",
+    "created": "2026-12-04"
   }
 ]

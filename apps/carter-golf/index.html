@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>Carter Golf</title>
+  <meta name="description" content="Nine holes of minimalist mini golf — Carter is the ball">
+  <link rel="stylesheet" href="../../shared/base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="back" href="../../" aria-label="All apps">&larr;</a>
+  <button class="restart" id="restart" aria-label="New round">↻</button>
+  <main class="wrap">
+    <canvas id="game" aria-label="Carter Golf game"></canvas>
+    <div class="card" id="card" hidden>
+      <div class="total" id="total"></div>
+      <div class="vs" id="vs"></div>
+      <div class="holes" id="holes"></div>
+      <button class="go" id="again" aria-label="Play again">↻</button>
+    </div>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
