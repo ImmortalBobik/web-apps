@@ -58,5 +58,11 @@
     "title": "Carter Beat",
     "description": "Hit the notes on the beat and make Carter dance — a four-lane rhythm game",
     "created": "2026-12-05"
+  },
+  {
+    "slug": "carter-skate",
+    "title": "Carter Skate",
+    "description": "Skate Carter across the rooftops — ollie gaps, grind rails and land your flips",
+    "created": "2026-12-06"
   }
 ]
