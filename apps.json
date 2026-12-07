@@ -64,5 +64,11 @@
     "title": "Carter Skate",
     "description": "Skate Carter across the rooftops — ollie gaps, grind rails and land your flips",
     "created": "2026-12-06"
+  },
+  {
+    "slug": "carter-fight",
+    "title": "Carter Fight",
+    "description": "Punch, kick and dodge Carter through five PC-part robots",
+    "created": "2026-12-07"
   }
 ]

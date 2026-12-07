@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>Carter Fight</title>
+  <meta name="description" content="Punch, kick and dodge Carter through five PC-part robots">
+  <link rel="stylesheet" href="../../shared/base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="back" href="../../" aria-label="All apps">&larr;</a>
+  <main class="wrap" id="wrap">
+    <canvas id="game" aria-label="Carter Fight game"></canvas>
+    <div class="ui" id="ui">
+      <div class="big" id="big">Carter Fight</div>
+      <div class="sub" id="sub"></div>
+      <button class="go" id="go" aria-label="Play">▶</button>
+    </div>
+    <div class="pad" id="pad">
+      <div><button data-k="left" aria-label="Left">◀</button><button data-k="right" aria-label="Right">▶</button></div>
+      <div class="acts"><button data-k="jump" aria-label="Jump">▲</button><button data-k="dodge" aria-label="Dodge">💨</button><button data-k="punch" aria-label="Punch">👊</button><button data-k="kick" aria-label="Kick">🦵</button></div>
+    </div>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
