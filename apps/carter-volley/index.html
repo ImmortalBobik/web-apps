@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>Carter Volley</title>
+  <meta name="description" content="Beach volleyball with Carter: spike, block and dive against robots or a friend">
+  <link rel="stylesheet" href="../../shared/base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="back" href="../../" aria-label="All apps">&larr;</a>
+  <main class="wrap" id="wrap">
+    <canvas id="game" aria-label="Carter Volley game"></canvas>
+    <div class="ui" id="ui">
+      <div class="big" id="big">Carter Volley</div>
+      <div class="sub" id="sub"></div>
+      <button class="go" id="go" aria-label="Play">▶</button>
+      <button class="go two" id="two" aria-label="Two players">2P</button>
+    </div>
+    <div class="pad" id="pad">
+      <div><button data-k="left" aria-label="Left">◀</button><button data-k="right" aria-label="Right">▶</button></div>
+      <div><button data-k="jump" aria-label="Jump">▲</button><button data-k="hit" aria-label="Hit">🏐</button></div>
+    </div>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
