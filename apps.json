@@ -76,5 +76,11 @@
     "title": "Carter Volley",
     "description": "Beach volleyball with Carter: spike, block and dive against robots or a friend",
     "created": "2026-12-08"
+  },
+  {
+    "slug": "carter-jet",
+    "title": "Carter Jet",
+    "description": "Jetpack Carter blasts through waves of robot drones — how many waves can you survive?",
+    "created": "2026-12-09"
   }
 ]
