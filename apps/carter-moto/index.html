@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>Carter Moto</title>
+  <meta name="description" content="Ride Carter's dirt bike over hills, gaps and stairs — balance, land, beat the clock">
+  <link rel="stylesheet" href="../../shared/base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="back" href="../../" aria-label="All apps">&larr;</a>
+  <button class="redo" id="redo" aria-label="Restart" hidden>↻</button>
+  <main class="wrap" id="wrap">
+    <canvas id="game" aria-label="Carter Moto game"></canvas>
+    <div class="ui" id="ui">
+      <div class="big" id="big">Carter Moto</div>
+      <div class="sub" id="sub"></div>
+      <div class="levels" id="levels"></div>
+      <div class="row" id="row" hidden>
+        <button class="go small" id="list" aria-label="Levels">☰</button>
+        <button class="go" id="again" aria-label="Retry">↻</button>
+        <button class="go small" id="next" aria-label="Next level">▶</button>
+      </div>
+    </div>
+    <div class="pad" id="pad">
+      <div><button data-k="back" aria-label="Lean back">↶</button><button data-k="fwd" aria-label="Lean forward">↷</button></div>
+      <div><button data-k="brake" aria-label="Brake">■</button><button data-k="gas" aria-label="Gas" class="gas">▶</button></div>
+    </div>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

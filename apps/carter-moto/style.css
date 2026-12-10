@@ -1,0 +1,34 @@
+html, body { height: 100%; }
+body { margin: 0; overflow: hidden; overscroll-behavior: none; user-select: none; -webkit-user-select: none; background: #f3e9da; }
+.back, .redo {
+  position: fixed; top: 12px; z-index: 3; margin: 0; padding: 0; border: 0;
+  width: 36px; height: 36px; display: grid; place-items: center;
+  border-radius: 50%; background: rgb(255 255 255 / 0.85); color: #333; font-size: 1.1rem;
+}
+.back { left: 12px; }
+.redo { left: 56px; }
+.redo[hidden] { display: none; }
+.wrap { position: fixed; inset: 0; width: 100%; max-width: none; margin: 0; padding: 0; touch-action: none; }
+canvas { display: block; width: 100%; height: 100%; }
+.ui { position: absolute; left: 0; right: 0; top: 12%; z-index: 2; text-align: center; color: #1d1d1f; transition: opacity 0.2s; }
+.ui.hide { opacity: 0; pointer-events: none; }
+.big { font-size: clamp(2.2rem, 10vw, 4rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1; }
+.sub { margin-top: 10px; padding: 0 16px; font-size: 0.9rem; color: #6b6153; min-height: 1.2em; }
+.levels { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 18px auto 0; max-width: 420px; }
+.levels[hidden], .row[hidden] { display: none; }
+.levels button { position: relative; width: 58px; height: 58px; padding: 0; border: 0; border-radius: 50%; background: #1d1d1f; color: #fff; font-size: 1.25rem; font-weight: 800; }
+.levels button:disabled { background: rgb(29 29 31 / 0.15); color: rgb(29 29 31 / 0.35); }
+.levels button i { position: absolute; right: -2px; bottom: -2px; width: 18px; height: 18px; border-radius: 50%; border: 3px solid #f3e9da; }
+.row { display: flex; justify-content: center; align-items: center; gap: 12px; margin-top: 18px; }
+.go { width: 64px; height: 64px; padding: 0; border-radius: 50%; border: 0; background: #1d1d1f; color: #fff; font-size: 1.5rem; }
+.go.small { width: 48px; height: 48px; font-size: 1.1rem; background: #fff; color: #1d1d1f; }
+.go[hidden] { display: none; }
+.pad { display: none; position: absolute; left: 14px; right: 14px; bottom: max(22px, env(safe-area-inset-bottom)); justify-content: space-between; }
+.pad > div { display: flex; gap: 10px; }
+.pad button {
+  width: 68px; height: 68px; padding: 0; border: 0; border-radius: 50%; font-size: 1.6rem;
+  background: rgb(255 255 255 / 0.8); color: #1d1d1f; touch-action: none; -webkit-tap-highlight-color: transparent;
+}
+.pad button.gas { background: rgb(29 29 31 / 0.85); color: #fff; }
+.pad button.on { background: #ff5a4e; color: #fff; }
+@media (pointer: coarse), (max-width: 600px) { .pad { display: flex; } }

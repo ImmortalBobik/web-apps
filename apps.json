@@ -82,5 +82,11 @@
     "title": "Carter Jet",
     "description": "Jetpack Carter blasts through waves of robot drones — how many waves can you survive?",
     "created": "2026-12-09"
+  },
+  {
+    "slug": "carter-moto",
+    "title": "Carter Moto",
+    "description": "Ride Carter's dirt bike over hills, gaps and stairs — balance, land, beat the clock",
+    "created": "2026-12-10"
   }
 ]
