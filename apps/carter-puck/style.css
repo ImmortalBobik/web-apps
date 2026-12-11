@@ -1,0 +1,18 @@
+html, body { height: 100%; }
+body { margin: 0; overflow: hidden; overscroll-behavior: none; user-select: none; -webkit-user-select: none; background: #e9edf3; }
+.back {
+  position: fixed; top: 12px; left: 12px; z-index: 3; margin: 0;
+  width: 36px; height: 36px; display: grid; place-items: center;
+  border-radius: 50%; background: rgb(255 255 255 / 0.85); color: #333; font-size: 1.1rem;
+}
+.wrap { position: fixed; inset: 0; width: 100%; max-width: none; margin: 0; padding: 0; touch-action: none; }
+.wrap.playing canvas { cursor: none; }
+canvas { display: block; width: 100%; height: 100%; }
+.ui { position: absolute; left: 0; right: 0; top: 30%; z-index: 2; text-align: center; color: #1d1d1f; transition: opacity 0.2s; }
+.ui.hide { opacity: 0; pointer-events: none; }
+.big { font-size: clamp(2.2rem, 10vw, 3.6rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1; text-shadow: 0 2px 0 #fff; }
+.sub { margin-top: 10px; padding: 0 16px; font-size: 0.9rem; color: #5f6672; min-height: 1.1em; }
+.row { display: flex; justify-content: center; gap: 12px; margin-top: 16px; }
+.go { width: 64px; height: 64px; padding: 0; border-radius: 50%; border: 0; background: #1d1d1f; color: #fff; font-size: 1.5rem; }
+.go.two { background: #fff; color: #1d1d1f; font-size: 1.1rem; font-weight: 800; }
+.go[hidden] { display: none; }

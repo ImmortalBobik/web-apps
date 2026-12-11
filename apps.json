@@ -88,5 +88,11 @@
     "title": "Carter Moto",
     "description": "Ride Carter's dirt bike over hills, gaps and stairs — balance, land, beat the clock",
     "created": "2026-12-10"
+  },
+  {
+    "slug": "carter-puck",
+    "title": "Carter Puck",
+    "description": "Air hockey with Carter's face on your striker — beat four robots or a friend",
+    "created": "2026-12-11"
   }
 ]
