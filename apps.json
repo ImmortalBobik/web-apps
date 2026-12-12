@@ -94,5 +94,11 @@
     "title": "Carter Puck",
     "description": "Air hockey with Carter's face on your striker — beat four robots or a friend",
     "created": "2026-12-11"
+  },
+  {
+    "slug": "carter-pinball",
+    "title": "Carter Pinball",
+    "description": "Flip, bump and multiball your way around a pinball table with Carter at the centre",
+    "created": "2026-12-12"
   }
 ]
