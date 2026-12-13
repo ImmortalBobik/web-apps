@@ -100,5 +100,11 @@
     "title": "Carter Pinball",
     "description": "Flip, bump and multiball your way around a pinball table with Carter at the centre",
     "created": "2026-12-12"
+  },
+  {
+    "slug": "carter-bump",
+    "title": "Carter Bump",
+    "description": "Four Carters, one shrinking platform — dash and shove the others into the sea",
+    "created": "2026-12-13"
   }
 ]
