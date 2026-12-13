@@ -106,5 +106,11 @@
     "title": "Carter Bump",
     "description": "Four Carters, one shrinking platform — dash and shove the others into the sea",
     "created": "2026-12-13"
+  },
+  {
+    "slug": "carter-speedbuild",
+    "title": "Carter Speedbuild",
+    "description": "Help Carter build PCs in lightning-fast micro tasks — paste, RAM, screws, cables, RGB",
+    "created": "2026-12-13"
   }
 ]
