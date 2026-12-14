@@ -112,5 +112,11 @@
     "title": "Carter Speedbuild",
     "description": "Help Carter build PCs in lightning-fast micro tasks — paste, RAM, screws, cables, RGB",
     "created": "2026-12-13"
+  },
+  {
+    "slug": "carter-carry",
+    "title": "Carter Carry",
+    "description": "Rush a wobbling tower of PC parts to Carter's studio on a hand truck — don't drop it",
+    "created": "2026-12-14"
   }
 ]
