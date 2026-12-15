@@ -118,5 +118,11 @@
     "title": "Carter Carry",
     "description": "Rush a wobbling tower of PC parts to Carter's studio on a hand truck — don't drop it",
     "created": "2026-12-14"
+  },
+  {
+    "slug": "carter-vac",
+    "title": "Carter Vac",
+    "description": "Suck up dust bunnies inside a giant PC and blast them back out — Carter's on cleaning duty",
+    "created": "2026-12-15"
   }
 ]
