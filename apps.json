@@ -124,5 +124,11 @@
     "title": "Carter Vac",
     "description": "Suck up dust bunnies inside a giant PC and blast them back out — Carter's on cleaning duty",
     "created": "2026-12-15"
+  },
+  {
+    "slug": "carter-lasso",
+    "title": "Carter Lasso",
+    "description": "Run loops around runaway computer mice with Carter's ethernet cable before the battery dies",
+    "created": "2026-12-16"
   }
 ]
