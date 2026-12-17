@@ -130,5 +130,11 @@
     "title": "Carter Lasso",
     "description": "Run loops around runaway computer mice with Carter's ethernet cable before the battery dies",
     "created": "2026-12-16"
+  },
+  {
+    "slug": "carter-swing",
+    "title": "Carter Swing",
+    "description": "Swing Carter through a server hall on ethernet cables and outrun the blue screen of death",
+    "created": "2026-12-17"
   }
 ]
