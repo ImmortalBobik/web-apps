@@ -104,6 +104,7 @@ const ring = (x, y, r) => fx.push({ k: "ring", x, y, vx: 0, vy: 0, r, life: 0.3 
 function die(how) {
   if (state !== "play") return; state = "dead"; died = how; endT = 0; rope = null; hold = false; shake = 0.5; burst(0.5, 0.5, how === "wall" ? 1800 : 500); tone(how === "wall" ? 200 : 420, 0.7, 0.12, "sawtooth", 45);
 }
+const wallSpeed = () => Math.min(390 + Math.max(0, P.x) * 0.018, 1120); // just under his top speed (VMAX)
 function sim(dt) {
   T += dt; shake = Math.max(0, shake - dt); if (freeze > 0) { freeze -= dt; return; } flip = Math.max(0, flip - dt * 1.7);
   if (state === "menu") { const a = Math.sin(T * 1.5) * 0.35, L = 420; rope = { x: 0, y: 50, L, t: 9 }; P.x = Math.sin(a) * L; P.y = 50 + Math.cos(a) * L; P.vx = Math.cos(a) * Math.cos(T * 1.5) * 220; P.vy = 0; return; }
@@ -132,8 +133,8 @@ function sim(dt) {
   for (const c of coils) { c.a += dt * 1.6; c.cy = c.y + Math.sin(c.a) * c.amp; if (!c.hit && Math.hypot(P.x - c.x, P.y - 20 - c.cy) < 62) { c.hit = 1; rope = null; hold = false; streak = 0; P.vx *= 0.45; P.vy = -420; shake = 0.35; tone(1500, 0.3, 0.1, "sawtooth", 90); for (let i = 0; i < 16; i++) fx.push({ k: "dot", x: c.x, y: c.cy, vx: rand(-450, 450), vy: rand(-450, 450), r: rand(3, 7), c: i % 2 ? "#ffd23f" : "#ff5a4e", life: 0.5 }); } }
   chips = chips.filter((c) => { const d = Math.hypot(P.x - c.x, P.y - 30 - c.y); if (d < 62) { bonus += 3; tone(880 + (c.x % 5) * 70, 0.08, 0.05, "sine", 1500); for (let i = 0; i < 4; i++) fx.push({ k: "dot", x: c.x, y: c.y, vx: rand(-150, 150) + P.vx * 0.4, vy: rand(-200, 60), r: rand(2, 5), c: "#ffb020", life: 0.35 }); return false; } if (d < 130) { c.x += (P.x - c.x) * dt * 9; c.y += (P.y - 30 - c.y) * dt * 9; } return true; });
   if (v > SMASH && Math.random() < dt * 45) fx.push({ k: "wind", x: P.x - rand(20, 60), y: P.y + rand(-90, 60), vx: P.vx * 0.2, vy: P.vy * 0.2, dx: P.vx / v, dy: P.vy / v, life: 0.25 });
-  // the blue screen never stops, and never falls too far behind
-  wall = Math.max(wall + Math.min(390 + time * 5, 760) * dt, P.x - 820);
+  // the blue screen never stops, speeds up with every metre, and never falls too far behind
+  wall = Math.max(wall + wallSpeed() * dt, P.x - 820);
   score = Math.max(score, Math.floor(P.x / 50) + bonus); tidy();
   if (P.x < wall + 20) die("wall"); else if (P.y > HALL - 10) { for (let i = 0; i < 26; i++) fx.push({ k: "dot", x: P.x, y: FLOOR, vx: rand(-420, 420), vy: rand(-700, -100), r: rand(3, 8), c: i % 2 ? "#ffd23f" : "#7fe3ff", life: 0.6 }); die("fall"); P.vy = -520; P.vx *= 0.4; }
 }
