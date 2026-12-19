@@ -142,5 +142,11 @@
     "title": "Carter Dive",
     "description": "Free-fall Carter down an endless PC case — dodge fans, heatsinks and RAM, thread the gold rings",
     "created": "2026-12-18"
+  },
+  {
+    "slug": "carter-juggle",
+    "title": "Carter Juggle",
+    "description": "Keep a growing pile of PC parts in the air with Carter's head — don't let anything hit the floor",
+    "created": "2026-12-19"
   }
 ]
