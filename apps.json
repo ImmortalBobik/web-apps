@@ -148,5 +148,11 @@
     "title": "Carter Juggle",
     "description": "Keep a growing pile of PC parts in the air with Carter's head — don't let anything hit the floor",
     "created": "2026-12-19"
+  },
+  {
+    "slug": "carter-slash",
+    "title": "Carter Slash",
+    "description": "Dash Carter through swarms of computer viruses with a giant screwdriver — line them up and cut them all at once",
+    "created": "2026-12-20"
   }
 ]
