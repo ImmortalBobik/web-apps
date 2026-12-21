@@ -154,5 +154,11 @@
     "title": "Carter Slash",
     "description": "Dash Carter through swarms of computer viruses with a giant screwdriver — line them up and cut them all at once",
     "created": "2026-12-20"
+  },
+  {
+    "slug": "carter-pogo",
+    "title": "Carter Pogo",
+    "description": "Bounce Carter across rooftops of PC parts on a pogo stick — lean, land upright and flip for bonus",
+    "created": "2026-12-21"
   }
 ]
