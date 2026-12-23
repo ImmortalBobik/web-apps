@@ -166,5 +166,11 @@
     "title": "Carter Wrecker",
     "description": "Whip an old CRT monitor around on its cable and smash angry office machines into each other",
     "created": "2026-12-22"
+  },
+  {
+    "slug": "carter-drill",
+    "title": "Carter Drill",
+    "description": "Ride a giant power drill through blobs of thermal paste — burst out, fly the gap and dive into the next before it melts",
+    "created": "2026-12-23"
   }
 ]
