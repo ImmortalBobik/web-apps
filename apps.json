@@ -178,5 +178,11 @@
     "title": "Carter Shred",
     "description": "Snowboard Carter down a mountain on a keyboard, towing a growing train of gift PCs — deliver them before the avalanche hits",
     "created": "2026-12-24"
+  },
+  {
+    "slug": "carter-disc",
+    "title": "Carter Disc",
+    "description": "Draw a path and Carter throws a razor-sharp CD along it — curve around shields and slice whole crowds of robots in one throw",
+    "created": "2026-12-25"
   }
 ]
