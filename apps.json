@@ -184,5 +184,11 @@
     "title": "Carter Disc",
     "description": "Draw a path and Carter throws a razor-sharp CD along it — curve around shields and slice whole crowds of robots in one throw",
     "created": "2026-12-25"
+  },
+  {
+    "slug": "carter-ball",
+    "title": "Carter Ball",
+    "description": "Run on top of a giant rolling trackball, squash computer bugs and don't roll off the mousepad — the ball grows until Carter slams it",
+    "created": "2026-12-26"
   }
 ]
