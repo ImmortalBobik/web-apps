@@ -196,5 +196,11 @@
     "title": "Carter Blast",
     "description": "Fly up a burning PC on the kick of a fire extinguisher — the foam that lifts Carter also puts out the flames",
     "created": "2026-12-27"
+  },
+  {
+    "slug": "carter-laser",
+    "title": "Carter Laser",
+    "description": "Rogue computer mice fire lasers at Carter — bounce the beams off a PC's glass side panel and slice up everything around him",
+    "created": "2026-12-28"
   }
 ]
