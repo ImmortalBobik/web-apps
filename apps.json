@@ -202,5 +202,11 @@
     "title": "Carter Laser",
     "description": "Rogue computer mice fire lasers at Carter — bounce the beams off a PC's glass side panel and slice up everything around him",
     "created": "2026-12-28"
+  },
+  {
+    "slug": "carter-copy",
+    "title": "Carter Copy",
+    "description": "Defend Carter's PC with copies of yourself — every nine seconds time rewinds and your last run comes back to fight beside you",
+    "created": "2026-12-29"
   }
 ]
