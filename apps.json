@@ -208,5 +208,17 @@
     "title": "Carter Copy",
     "description": "Defend Carter's PC with copies of yourself — every nine seconds time rewinds and your last run comes back to fight beside you",
     "created": "2026-12-29"
+  },
+  {
+    "slug": "carter-zoom",
+    "title": "Carter Zoom",
+    "description": "Zoom Carter in and out while he runs — shrink under giant PC parts, grow to smash straight through walls",
+    "created": "2026-12-30"
+  },
+  {
+    "slug": "carter-dark",
+    "title": "Carter Dark",
+    "description": "A pitch-black server room, one flashlight and glowing eyes everywhere — ghosts burn in Carter's light and creep up behind his back",
+    "created": "2026-12-30"
   }
 ]
