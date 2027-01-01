@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carter Daily</title>
+  <meta name="description" content="Today's Carter game and its video">
+  <link rel="stylesheet" href="../shared/base.css">
+  <style>
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #0b0c14; color: #fff; text-align: center; }
+    main { padding: 16px; width: min(100%, 420px); box-sizing: border-box; }
+    h1 { margin: 0 0 12px; font-size: 1.9rem; font-weight: 900; letter-spacing: -0.03em; }
+    video { display: block; margin: 0 auto; max-width: 100%; max-height: 68vh; border-radius: 18px; background: #000; }
+    nav { display: flex; gap: 10px; margin-top: 14px; }
+    nav a { flex: 1; padding: 14px 8px; border-radius: 14px; background: #ff3b30; color: #fff; font: inherit; font-weight: 800; text-decoration: none; }
+    nav a + a { background: #262a3c; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 id="title">Carter Daily</h1>
+    <video id="video" controls playsinline loop></video>
+    <nav><a id="save" download="carter-daily.mp4">Save video</a><a id="play">Play</a></nav>
+  </main>
+  <script type="module">
+    const t = await (await fetch("today.json", { cache: "no-store" })).json(), src = `carter-daily.mp4?v=${t.date}-${t.slug}`, $ = (s) => document.querySelector(s);
+    $("#title").textContent = t.title; $("#video").src = src; $("#save").href = src; $("#play").href = `../apps/${t.slug}/`;
+  </script>
+</body>
+</html>
