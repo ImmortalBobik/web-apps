@@ -226,5 +226,11 @@
     "title": "Carter Flip",
     "description": "Carter is trapped inside a PC where every wall can be the floor — tap a wall, gravity flips and he dives fist-first into the bugs",
     "created": "2027-01-01"
+  },
+  {
+    "slug": "carter-wave",
+    "title": "Carter Wave",
+    "description": "Whip a long cable and send waves up it to fling off the crawling bugs — don't let a wave hit the fans",
+    "created": "2027-01-01"
   }
 ]
