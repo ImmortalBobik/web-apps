@@ -220,5 +220,11 @@
     "title": "Carter Dark",
     "description": "A pitch-black server room, one flashlight and glowing eyes everywhere — ghosts burn in Carter's light and creep up behind his back",
     "created": "2026-12-30"
+  },
+  {
+    "slug": "carter-flip",
+    "title": "Carter Flip",
+    "description": "Carter is trapped inside a PC where every wall can be the floor — tap a wall, gravity flips and he dives fist-first into the bugs",
+    "created": "2027-01-01"
   }
 ]

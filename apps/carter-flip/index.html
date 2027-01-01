@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>Carter Flip</title>
+  <meta name="description" content="Carter is trapped inside a PC where every wall can be the floor — tap a wall, gravity flips and he dives fist-first into the bugs">
+  <link rel="stylesheet" href="../../shared/base.css">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    { "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    } }
+  </script>
+</head>
+<body>
+  <a class="back" href="../../" aria-label="All apps">&larr;</a>
+  <main class="wrap" id="wrap">
+    <canvas id="game" aria-label="Carter Flip game"></canvas>
+    <div class="hurt" id="hurt"></div>
+    <div class="score" id="score"></div>
+    <div class="bar" id="bar"><i></i></div>
+    <div class="hearts" id="hearts"></div>
+    <div class="pops" id="pops"></div>
+    <div class="ui" id="ui">
+      <div class="big" id="big">Carter Flip</div>
+      <div class="sub" id="sub">tap a wall</div>
+      <button class="go" id="go" aria-label="Play">▶</button>
+    </div>
+    <div class="load" id="load"></div>
+  </main>
+  <script type="module">
+    import("./app.js").catch((e) => { console.error(e); document.querySelector("#load").classList.add("done"); document.querySelector("#sub").textContent = "this game needs 3D graphics (WebGL) and a connection"; document.querySelector("#go").remove(); });
+  </script>
+</body>
+</html>
