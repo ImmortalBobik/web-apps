@@ -232,5 +232,11 @@
     "title": "Carter Wave",
     "description": "Whip a long cable and send waves up it to fling off the crawling bugs — don't let a wave hit the fans",
     "created": "2027-01-01"
+  },
+  {
+    "slug": "carter-swap",
+    "title": "Carter Swap",
+    "description": "Tap an angry machine to swap places with it — its friends' shots hit it instead of Carter",
+    "created": "2027-01-02"
   }
 ]
